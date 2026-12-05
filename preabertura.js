@@ -24,7 +24,7 @@
   }
 
   function linkListaDeEspera() {
-    var texto = 'Olá! Quero entrar na lista de espera da Pedra do Céu Cabanas.';
+    var texto = 'Olá! Tenho uma dúvida sobre as datas da Pedra do Céu Cabanas.';
     try {
       if (typeof waLink === 'function') return waLink(texto);
     } catch (e) { /* usa o link simples abaixo */ }
@@ -50,13 +50,13 @@
         'Escolha o check-in a partir de ' + ABERTURA_BR + ' ou '
       ));
       var a = document.createElement('a');
-      a.textContent = 'entre na lista de espera';
+      a.textContent = 'fale com a gente pelo WhatsApp';
       a.href = linkListaDeEspera();
       a.target = '_blank';
       a.rel = 'noopener';
       a.style.textDecoration = 'underline';
       msg.appendChild(a);
-      msg.appendChild(document.createTextNode(' para ser avisado em primeira mão sobre novas datas.'));
+      msg.appendChild(document.createTextNode(' para tirar dúvidas.'));
       var botao = document.getElementById('submitBtn');
       if (botao) botao.textContent = 'Estadias a partir de ' + ABERTURA_BR;
     } finally {
