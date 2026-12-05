@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-03T20:39:40.409Z",
+  "generatedAt": "2026-12-05T20:25:00.000Z",
   "rules": {
     "weekendMinNights": 2,
     "weekendPairs": [
@@ -18,7 +18,7 @@
           "name": "Réveillon",
           "from": "2026-12-31",
           "to": "2027-01-03",
-          "price": 1300,
+          "price": 1100,
           "minNights": 3
         },
         {
@@ -29,11 +29,60 @@
           "minNights": 3
         },
         {
+          "name": "Data Magna de Pernambuco",
+          "from": "2027-03-05",
+          "to": "2027-03-07",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "São José (Bezerros)",
+          "from": "2027-03-19",
+          "to": "2027-03-21",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
           "name": "Semana Santa",
           "from": "2027-03-25",
           "to": "2027-03-28",
           "price": 1300,
           "minNights": 3
+        },
+        {
+          "name": "Tiradentes",
+          "from": "2027-04-20",
+          "to": "2027-04-21",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Dia do Trabalho",
+          "from": "2027-04-30",
+          "to": "2027-05-02",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Emancipação de Bezerros",
+          "from": "2027-05-17",
+          "to": "2027-05-18",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Corpus Christi",
+          "from": "2027-05-26",
+          "to": "2027-05-29",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "São João na Serra (4 a 6/06)",
+          "from": "2027-06-04",
+          "to": "2027-06-06",
+          "price": 1100,
+          "minNights": 2
         },
         {
           "name": "Dia dos Namorados",
@@ -43,11 +92,74 @@
           "minNights": 2
         },
         {
+          "name": "São João na Serra (18 a 20/06)",
+          "from": "2027-06-18",
+          "to": "2027-06-20",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
           "name": "São João",
           "from": "2027-06-23",
           "to": "2027-06-27",
           "price": 1300,
           "minNights": 4
+        },
+        {
+          "name": "Independência",
+          "from": "2027-09-04",
+          "to": "2027-09-07",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Nossa Senhora Aparecida",
+          "from": "2027-10-09",
+          "to": "2027-10-12",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Finados",
+          "from": "2027-10-30",
+          "to": "2027-11-02",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Proclamação da República",
+          "from": "2027-11-12",
+          "to": "2027-11-15",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Consciência Negra",
+          "from": "2027-11-19",
+          "to": "2027-11-21",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Nossa Senhora da Conceição",
+          "from": "2027-12-07",
+          "to": "2027-12-08",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Natal",
+          "from": "2027-12-23",
+          "to": "2027-12-26",
+          "price": 1100,
+          "minNights": 2
+        },
+        {
+          "name": "Réveillon 2027/2028",
+          "from": "2027-12-30",
+          "to": "2028-01-02",
+          "price": 1100,
+          "minNights": 2
         }
       ],
       "days": {
@@ -317,7 +429,7 @@
           "name": "Réveillon",
           "from": "2026-12-31",
           "to": "2027-01-03",
-          "price": 1500,
+          "price": 1300,
           "minNights": 3
         },
         {
@@ -328,11 +440,60 @@
           "minNights": 3
         },
         {
+          "name": "Data Magna de Pernambuco",
+          "from": "2027-03-05",
+          "to": "2027-03-07",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "São José (Bezerros)",
+          "from": "2027-03-19",
+          "to": "2027-03-21",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
           "name": "Semana Santa",
           "from": "2027-03-25",
           "to": "2027-03-28",
           "price": 1500,
           "minNights": 3
+        },
+        {
+          "name": "Tiradentes",
+          "from": "2027-04-20",
+          "to": "2027-04-21",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Dia do Trabalho",
+          "from": "2027-04-30",
+          "to": "2027-05-02",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Emancipação de Bezerros",
+          "from": "2027-05-17",
+          "to": "2027-05-18",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Corpus Christi",
+          "from": "2027-05-26",
+          "to": "2027-05-29",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "São João na Serra (4 a 6/06)",
+          "from": "2027-06-04",
+          "to": "2027-06-06",
+          "price": 1200,
+          "minNights": 2
         },
         {
           "name": "Dia dos Namorados",
@@ -342,11 +503,74 @@
           "minNights": 2
         },
         {
+          "name": "São João na Serra (18 a 20/06)",
+          "from": "2027-06-18",
+          "to": "2027-06-20",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
           "name": "São João",
           "from": "2027-06-23",
           "to": "2027-06-27",
           "price": 1500,
           "minNights": 4
+        },
+        {
+          "name": "Independência",
+          "from": "2027-09-04",
+          "to": "2027-09-07",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Nossa Senhora Aparecida",
+          "from": "2027-10-09",
+          "to": "2027-10-12",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Finados",
+          "from": "2027-10-30",
+          "to": "2027-11-02",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Proclamação da República",
+          "from": "2027-11-12",
+          "to": "2027-11-15",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Consciência Negra",
+          "from": "2027-11-19",
+          "to": "2027-11-21",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Nossa Senhora da Conceição",
+          "from": "2027-12-07",
+          "to": "2027-12-08",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Natal",
+          "from": "2027-12-23",
+          "to": "2027-12-26",
+          "price": 1200,
+          "minNights": 2
+        },
+        {
+          "name": "Réveillon 2027/2028",
+          "from": "2027-12-30",
+          "to": "2028-01-02",
+          "price": 1200,
+          "minNights": 2
         }
       ],
       "days": {
@@ -616,7 +840,7 @@
           "name": "Réveillon",
           "from": "2026-12-31",
           "to": "2027-01-03",
-          "price": 1800,
+          "price": 1500,
           "minNights": 3
         },
         {
@@ -627,11 +851,60 @@
           "minNights": 3
         },
         {
+          "name": "Data Magna de Pernambuco",
+          "from": "2027-03-05",
+          "to": "2027-03-07",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "São José (Bezerros)",
+          "from": "2027-03-19",
+          "to": "2027-03-21",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
           "name": "Semana Santa",
           "from": "2027-03-25",
           "to": "2027-03-28",
           "price": 1800,
           "minNights": 3
+        },
+        {
+          "name": "Tiradentes",
+          "from": "2027-04-20",
+          "to": "2027-04-21",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Dia do Trabalho",
+          "from": "2027-04-30",
+          "to": "2027-05-02",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Emancipação de Bezerros",
+          "from": "2027-05-17",
+          "to": "2027-05-18",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Corpus Christi",
+          "from": "2027-05-26",
+          "to": "2027-05-29",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "São João na Serra (4 a 6/06)",
+          "from": "2027-06-04",
+          "to": "2027-06-06",
+          "price": 1300,
+          "minNights": 2
         },
         {
           "name": "Dia dos Namorados",
@@ -641,11 +914,74 @@
           "minNights": 2
         },
         {
+          "name": "São João na Serra (18 a 20/06)",
+          "from": "2027-06-18",
+          "to": "2027-06-20",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
           "name": "São João",
           "from": "2027-06-23",
           "to": "2027-06-27",
           "price": 1800,
           "minNights": 4
+        },
+        {
+          "name": "Independência",
+          "from": "2027-09-04",
+          "to": "2027-09-07",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Nossa Senhora Aparecida",
+          "from": "2027-10-09",
+          "to": "2027-10-12",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Finados",
+          "from": "2027-10-30",
+          "to": "2027-11-02",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Proclamação da República",
+          "from": "2027-11-12",
+          "to": "2027-11-15",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Consciência Negra",
+          "from": "2027-11-19",
+          "to": "2027-11-21",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Nossa Senhora da Conceição",
+          "from": "2027-12-07",
+          "to": "2027-12-08",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Natal",
+          "from": "2027-12-23",
+          "to": "2027-12-26",
+          "price": 1300,
+          "minNights": 2
+        },
+        {
+          "name": "Réveillon 2027/2028",
+          "from": "2027-12-30",
+          "to": "2028-01-02",
+          "price": 1300,
+          "minNights": 2
         }
       ],
       "days": {
