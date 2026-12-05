@@ -5,7 +5,7 @@
    só acrescenta o desconto no total mostrado e na mensagem do WhatsApp.
    Configuração em cupons.json. Sem esse arquivo, nada aparece na página.
 
-   Regras: desconto único (percentual do cupons.json) sobre as DIÁRIAS; adicionais
+   Regras: desconto de cada cupom (campo 'percentual'; sem ele, o geral) sobre as DIÁRIAS; adicionais
    não entram; noites em datas comemorativas ficam sem desconto; não acumula
    (vale um só); a confirmação final é sempre da equipe, pelo WhatsApp. */
 (function () {
@@ -43,7 +43,7 @@
     var dia = parseInt(hoje().slice(8, 10), 10);
     return dia >= p.diaInicio && dia <= p.diaFim;
   }
-  function percentual() { return Number(cfg && cfg.percentual) || 10; }
+  function percentual() { return Number(estado && estado.percentual) || Number(cfg && cfg.percentual) || 10; }
   function dinheiro(v) { return typeof formatMoney === 'function' ? formatMoney(v) : 'R$ ' + v.toFixed(2).replace('.', ','); }
 
   function estadoAtivo() {
@@ -190,7 +190,7 @@
         erro('Este cupom não está válido hoje.'); return;
       }
       el.input.value = '';
-      definir({ tipo: 'parceiro', nome: achado.parceiro || 'Parceiro' });
+      definir({ tipo: 'parceiro', nome: achado.parceiro || 'Parceiro', percentual: achado.percentual });
     });
   }
 
@@ -231,13 +231,13 @@
               '<button type="button" class="cupom-btn" id="cupomPromoBtn">Aplicar desconto</button></div>';
     }
     if (temCupons) {
-      html += '<label for="cupomInput" style="display:block;margin-bottom:6px">Tem um cupom de parceiro?</label>' +
+      html += '<label for="cupomInput" style="display:block;margin-bottom:6px">Tem um cupom de desconto?</label>' +
               '<div class="cupom-linha"><div class="field"><input type="text" id="cupomInput" placeholder="Código do cupom" autocomplete="off" autocapitalize="characters" spellcheck="false"></div>' +
               '<button type="button" class="cupom-btn" id="cupomAplicarBtn">Aplicar</button></div>';
     }
     html += '<div class="cupom-chip" id="cupomChip" style="display:none"><span>🎟️ <b id="cupomChipNome"></b></span><button type="button" id="cupomRemover" aria-label="Remover cupom">×</button></div>' +
             '<div class="cupom-msg" id="cupomMsg" role="status" aria-live="polite"></div>' +
-            '<div class="cupom-regras">Desconto de ' + percentual() + '% sobre as diárias; os adicionais não entram. Não vale em datas comemorativas e períodos especiais, não se acumula com outras ofertas e depende da confirmação de disponibilidade pela nossa equipe.</div>';
+            '<div class="cupom-regras">O desconto vale sobre as diárias; os adicionais não entram. Não vale em datas comemorativas e períodos especiais, não se acumula com outras ofertas e depende da confirmação de disponibilidade pela nossa equipe.</div>';
     box.innerHTML = html;
     botao.parentNode.insertBefore(box, botao);
 

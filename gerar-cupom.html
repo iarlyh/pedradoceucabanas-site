@@ -28,7 +28,7 @@
 <body>
 <div class="wrap">
   <h1>Novo cupom de parceiro</h1>
-  <p class="sub">Desconto fixo de 10% nas diárias. Esta página não grava nada: ela só prepara a linha para o arquivo cupons.json.</p>
+  <p class="sub">Defina o código e o desconto aplicável às diárias. Esta página não grava nada: ela só prepara a linha para o arquivo cupons.json.</p>
 
   <label for="parceiro">Nome do parceiro (aparece para o hóspede e na mensagem do WhatsApp)</label>
   <input id="parceiro" placeholder="Ex.: Maria Silva Viagens">
@@ -39,6 +39,9 @@
     <button type="button" class="claro" id="sortear">Sugerir um código</button>
   </div>
   <div class="aviso">Prefira códigos difíceis de adivinhar (letras e números misturados). Maiúsculas, minúsculas, espaços e hífens não fazem diferença para o hóspede.</div>
+
+  <label for="desconto">Desconto nas diárias (%)</label>
+  <input id="desconto" type="number" min="1" max="100" step="1" placeholder="Ex.: 10">
 
   <div class="linha">
     <div><label for="de">Vale a partir de (opcional)</label><input id="de" type="date"></div>
@@ -85,8 +88,10 @@
     var codigo = normaliza($('codigo').value);
     if (!parceiro) { alert('Escreva o nome do parceiro.'); return; }
     if (codigo.length < 6) { alert('Use um código com pelo menos 6 letras ou números.'); return; }
+    var desconto = Number($('desconto').value);
+    if (!(desconto >= 1 && desconto <= 100)) { alert('Informe o desconto, de 1 a 100.'); return; }
     sha256(SAL + codigo).then(function (hash) {
-      var o = { hash: hash, parceiro: parceiro, ativo: true };
+      var o = { hash: hash, parceiro: parceiro, percentual: desconto, ativo: true };
       if ($('de').value) o.validoDe = $('de').value;
       if ($('ate').value) o.validoAte = $('ate').value;
       $('codigoFinal').textContent = $('codigo').value.trim().toUpperCase();
