@@ -13,6 +13,10 @@
     {
       "pergunta": "Como faço para utilizar o carregador veicular?",
       "resposta": "O uso do carregador veicular deve ser solicitado pelo hóspede antes do check-in e depende do pagamento prévio de uma taxa única de carregamento. Para o valor da taxa e a solicitação, o hóspede deve falar com a nossa equipe."
+    },
+    {
+      "pergunta": "Há acessibilidade? As cabanas são acessíveis a pessoas com mobilidade reduzida ou cadeirantes?",
+      "resposta": "O acesso às cabanas é feito por escadas, que são leves e têm corrimão. A estrutura comporta pessoas com mobilidade limitada de grau leve, mas não é acessível a cadeirantes. Existe um acesso pelos fundos, que facilita o transporte das malas e reduz significativamente a quantidade de degraus a subir."
     }
   ]
 }
