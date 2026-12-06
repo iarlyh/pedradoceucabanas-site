@@ -21,6 +21,14 @@
     {
       "pergunta": "Tem café da manhã?",
       "resposta": "Sim. O café da manhã é servido em uma cesta deixada na varanda da cabana, entre 7h e 8h."
+    },
+    {
+      "pergunta": "Possui Wi-Fi?",
+      "resposta": "Sim. Toda a área é coberta por Wi-Fi Starlink."
+    },
+    {
+      "pergunta": "Qual o horário de check-in e de check-out?",
+      "resposta": "O check-in é às 14h e o check-out é às 11h."
     }
   ]
 }
