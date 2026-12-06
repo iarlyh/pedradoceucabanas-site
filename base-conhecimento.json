@@ -40,7 +40,7 @@
     },
     {
       "pergunta": "Roupa de cama e toalhas estão incluídas?",
-      "resposta": "Sim. O enxoval, com roupa de cama e toalhas, está incluído para 2 pessoas."
+      "resposta": "Sim. O enxoval, com roupa de cama e toalhas, está incluído para 2 pessoas. Para mais pessoas, há taxa adicional; os valores devem ser consultados com a nossa equipe."
     },
     {
       "pergunta": "Tem chuveiro com água quente e secador de cabelo?",
@@ -65,6 +65,26 @@
     {
       "pergunta": "É possível emitir nota fiscal?",
       "resposta": "Sim, é possível emitir nota fiscal."
+    },
+    {
+      "pergunta": "Quantas vagas de estacionamento há?",
+      "resposta": "Há 5 vagas de estacionamento."
+    },
+    {
+      "pergunta": "Qual a distância da pista e da vila de Serra Negra?",
+      "resposta": "Ficamos a 200 metros da pista, com estrada de fácil acesso, e a 1.500 metros da Vila de Serra Negra (Igrejinha)."
+    },
+    {
+      "pergunta": "Posso receber visitantes ou usar som alto?",
+      "resposta": "Não. Visitantes e som alto não são permitidos."
+    },
+    {
+      "pergunta": "Crianças podem se hospedar? Há berço?",
+      "resposta": "Crianças são bem-vindas, mas não dispomos de berços. Não se recomenda a presença de crianças muito pequenas, devido à altura."
+    },
+    {
+      "pergunta": "Posso fazer check-in antecipado ou saída tardia (late checkout)?",
+      "resposta": "É possível, mediante consulta à nossa equipe, e com cobrança de adicional."
     }
   ]
 }
