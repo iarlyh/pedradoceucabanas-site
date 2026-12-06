@@ -29,6 +29,14 @@
     {
       "pergunta": "Qual o horário de check-in e de check-out?",
       "resposta": "O check-in é às 14h e o check-out é às 11h."
+    },
+    {
+      "pergunta": "Tem estacionamento?",
+      "resposta": "Sim, temos estacionamento."
+    },
+    {
+      "pergunta": "O acesso é difícil?",
+      "resposta": "Não. Ficamos a 200 metros da pista, com estrada de fácil acesso."
     }
   ]
 }
