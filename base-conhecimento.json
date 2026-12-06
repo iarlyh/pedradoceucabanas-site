@@ -17,6 +17,10 @@
     {
       "pergunta": "Há acessibilidade? As cabanas são acessíveis a pessoas com mobilidade reduzida ou cadeirantes?",
       "resposta": "O acesso às cabanas é feito por escadas, que são leves e têm corrimão. A estrutura comporta pessoas com mobilidade limitada de grau leve, mas não é acessível a cadeirantes. Existe um acesso pelos fundos, que facilita o transporte das malas e reduz significativamente a quantidade de degraus a subir."
+    },
+    {
+      "pergunta": "Tem café da manhã?",
+      "resposta": "Sim. O café da manhã é servido em uma cesta deixada na varanda da cabana, entre 7h e 8h."
     }
   ]
 }
