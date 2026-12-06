@@ -12,7 +12,7 @@
     },
     {
       "pergunta": "Como faço para utilizar o carregador veicular?",
-      "resposta": "O uso do carregador veicular deve ser solicitado pelo hóspede antes do check-in e depende do pagamento prévio de uma taxa única de carregamento. Para o valor da taxa e a solicitação, o hóspede deve falar com a nossa equipe."
+      "resposta": "O uso do carregador veicular deve ser solicitado pelo hóspede antes do check-in e depende do pagamento prévio de uma taxa única de carregamento, no valor de R$ 90."
     },
     {
       "pergunta": "Há acessibilidade? As cabanas são acessíveis a pessoas com mobilidade reduzida ou cadeirantes?",
@@ -37,6 +37,34 @@
     {
       "pergunta": "O acesso é difícil?",
       "resposta": "Não. Ficamos a 200 metros da pista, com estrada de fácil acesso."
+    },
+    {
+      "pergunta": "Roupa de cama e toalhas estão incluídas?",
+      "resposta": "Sim. O enxoval, com roupa de cama e toalhas, está incluído para 2 pessoas."
+    },
+    {
+      "pergunta": "Tem chuveiro com água quente e secador de cabelo?",
+      "resposta": "Sim. Há chuveiro com água quente e secador de cabelo."
+    },
+    {
+      "pergunta": "A lenha da lareira está incluída?",
+      "resposta": "Sim, a lenha está inclusa."
+    },
+    {
+      "pergunta": "Onde fica o mercado, a farmácia ou o posto de combustível mais próximo?",
+      "resposta": "Mercado, farmácia e posto de combustível ficam apenas no centro de Bezerros. Para pequenas compras, o hóspede pode recorrer à vilinha de Serra Negra ou ao delivery."
+    },
+    {
+      "pergunta": "Tem lavanderia ou máquina de lavar roupas?",
+      "resposta": "Não. Esse serviço não está disponível."
+    },
+    {
+      "pergunta": "Qual o horário de silêncio?",
+      "resposta": "O silêncio é absoluto das 22h às 8h."
+    },
+    {
+      "pergunta": "É possível emitir nota fiscal?",
+      "resposta": "Sim, é possível emitir nota fiscal."
     }
   ]
 }
