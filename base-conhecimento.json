@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-07",
+  "atualizadoEm": "2026-12-16",
   "como_usar": "Cada item tem 'pergunta' e 'resposta' aprovadas pelo proprietário. O bot lê este arquivo a cada 10 minutos. Escreva só o que está confirmado; não inclua nomes, telefones ou dados de hóspedes.",
   "itens": [
     {
@@ -89,6 +89,14 @@
     {
       "pergunta": "Quanto custam os adicionais de decoração romântica, piquenique ou tábua? Quais são os modelos?",
       "resposta": "Ainda não definimos os valores nem os modelos dos adicionais de decoração romântica, piquenique e tábua. Assim que essas informações estiverem definidas, o site e o guia serão atualizados."
+    },
+    {
+      "pergunta": "A cabana tem quartos? Como são as camas e a divisão do espaço?",
+      "resposta": "A cabana não tem quartos: é um espaço integrado, e o único ambiente fechado é o banheiro. A cama queen fica no mezanino e o sofá, que vira sofá-cama, fica na sala."
+    },
+    {
+      "pergunta": "A cabana aceita 4 pessoas? Há acréscimo?",
+      "resposta": "A cabana é idealizada para um casal, mas aceitamos até 4 pessoas. O acréscimo é apenas na taxa de limpeza e no enxoval; os valores devem ser consultados com a nossa equipe."
     }
   ]
 }
