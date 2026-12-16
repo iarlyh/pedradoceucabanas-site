@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:25:00.000Z",
+  "generatedAt": "2026-12-16T12:30:00.000Z",
   "rules": {
     "weekendMinNights": 2,
     "weekendPairs": [
@@ -16,15 +16,15 @@
       "specialPeriods": [
         {
           "name": "Réveillon",
-          "from": "2026-12-31",
-          "to": "2027-01-03",
-          "price": 1100,
-          "minNights": 3
+          "from": "2026-12-29",
+          "to": "2027-01-02",
+          "price": 1300,
+          "minNights": 2
         },
         {
           "name": "Carnaval",
-          "from": "2027-02-06",
-          "to": "2027-02-09",
+          "from": "2027-02-05",
+          "to": "2027-02-10",
           "price": 1300,
           "minNights": 3
         },
@@ -151,8 +151,8 @@
           "name": "Natal",
           "from": "2027-12-23",
           "to": "2027-12-26",
-          "price": 1100,
-          "minNights": 2
+          "price": 1300,
+          "minNights": 3
         },
         {
           "name": "Réveillon 2027/2028",
@@ -427,15 +427,15 @@
       "specialPeriods": [
         {
           "name": "Réveillon",
-          "from": "2026-12-31",
-          "to": "2027-01-03",
-          "price": 1300,
-          "minNights": 3
+          "from": "2026-12-29",
+          "to": "2027-01-02",
+          "price": 1500,
+          "minNights": 2
         },
         {
           "name": "Carnaval",
-          "from": "2027-02-06",
-          "to": "2027-02-09",
+          "from": "2027-02-05",
+          "to": "2027-02-10",
           "price": 1500,
           "minNights": 3
         },
@@ -562,8 +562,8 @@
           "name": "Natal",
           "from": "2027-12-23",
           "to": "2027-12-26",
-          "price": 1200,
-          "minNights": 2
+          "price": 1500,
+          "minNights": 3
         },
         {
           "name": "Réveillon 2027/2028",
@@ -838,15 +838,15 @@
       "specialPeriods": [
         {
           "name": "Réveillon",
-          "from": "2026-12-31",
-          "to": "2027-01-03",
-          "price": 1500,
-          "minNights": 3
+          "from": "2026-12-29",
+          "to": "2027-01-02",
+          "price": 1800,
+          "minNights": 2
         },
         {
           "name": "Carnaval",
-          "from": "2027-02-06",
-          "to": "2027-02-09",
+          "from": "2027-02-05",
+          "to": "2027-02-10",
           "price": 1800,
           "minNights": 3
         },
@@ -973,8 +973,8 @@
           "name": "Natal",
           "from": "2027-12-23",
           "to": "2027-12-26",
-          "price": 1300,
-          "minNights": 2
+          "price": 1800,
+          "minNights": 3
         },
         {
           "name": "Réveillon 2027/2028",
