@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:55:00.000Z",
+  "generatedAt": "2026-12-24T08:57:34.000Z",
   "rules": {
     "weekendMinNights": 2,
     "weekendPairs": [
@@ -416,6 +416,60 @@
           "status": "bloqueado"
         },
         "2026-12-27": {
+          "status": "bloqueado"
+        },
+        "2026-12-28": {
+          "status": "reservado"
+        },
+        "2026-12-29": {
+          "status": "bloqueado"
+        },
+        "2026-12-30": {
+          "status": "bloqueado"
+        },
+        "2026-12-31": {
+          "status": "bloqueado"
+        },
+        "2027-01-01": {
+          "status": "bloqueado"
+        },
+        "2027-01-02": {
+          "status": "bloqueado"
+        },
+        "2027-01-03": {
+          "status": "bloqueado"
+        },
+        "2027-01-04": {
+          "status": "bloqueado"
+        },
+        "2027-01-05": {
+          "status": "bloqueado"
+        },
+        "2027-01-06": {
+          "status": "bloqueado"
+        },
+        "2027-01-07": {
+          "status": "bloqueado"
+        },
+        "2027-01-08": {
+          "status": "bloqueado"
+        },
+        "2027-01-09": {
+          "status": "bloqueado"
+        },
+        "2027-01-10": {
+          "status": "bloqueado"
+        },
+        "2027-01-11": {
+          "status": "bloqueado"
+        },
+        "2027-01-12": {
+          "status": "bloqueado"
+        },
+        "2027-01-13": {
+          "status": "bloqueado"
+        },
+        "2027-01-14": {
           "status": "bloqueado"
         },
         "2027-06-01": {
@@ -1477,6 +1531,60 @@
         "2026-12-27": {
           "status": "bloqueado"
         },
+        "2026-12-28": {
+          "status": "bloqueado"
+        },
+        "2026-12-29": {
+          "status": "bloqueado"
+        },
+        "2026-12-30": {
+          "status": "bloqueado"
+        },
+        "2026-12-31": {
+          "status": "bloqueado"
+        },
+        "2027-01-01": {
+          "status": "bloqueado"
+        },
+        "2027-01-02": {
+          "status": "bloqueado"
+        },
+        "2027-01-03": {
+          "status": "bloqueado"
+        },
+        "2027-01-04": {
+          "status": "bloqueado"
+        },
+        "2027-01-05": {
+          "status": "bloqueado"
+        },
+        "2027-01-06": {
+          "status": "bloqueado"
+        },
+        "2027-01-07": {
+          "status": "bloqueado"
+        },
+        "2027-01-08": {
+          "status": "bloqueado"
+        },
+        "2027-01-09": {
+          "status": "bloqueado"
+        },
+        "2027-01-10": {
+          "status": "bloqueado"
+        },
+        "2027-01-11": {
+          "status": "bloqueado"
+        },
+        "2027-01-12": {
+          "status": "bloqueado"
+        },
+        "2027-01-13": {
+          "status": "bloqueado"
+        },
+        "2027-01-14": {
+          "status": "bloqueado"
+        },
         "2027-06-01": {
           "status": "bloqueado"
         },
@@ -2534,6 +2642,60 @@
           "status": "bloqueado"
         },
         "2026-12-27": {
+          "status": "bloqueado"
+        },
+        "2026-12-28": {
+          "status": "bloqueado"
+        },
+        "2026-12-29": {
+          "status": "bloqueado"
+        },
+        "2026-12-30": {
+          "status": "bloqueado"
+        },
+        "2026-12-31": {
+          "status": "bloqueado"
+        },
+        "2027-01-01": {
+          "status": "bloqueado"
+        },
+        "2027-01-02": {
+          "status": "bloqueado"
+        },
+        "2027-01-03": {
+          "status": "bloqueado"
+        },
+        "2027-01-04": {
+          "status": "bloqueado"
+        },
+        "2027-01-05": {
+          "status": "bloqueado"
+        },
+        "2027-01-06": {
+          "status": "bloqueado"
+        },
+        "2027-01-07": {
+          "status": "bloqueado"
+        },
+        "2027-01-08": {
+          "status": "bloqueado"
+        },
+        "2027-01-09": {
+          "status": "bloqueado"
+        },
+        "2027-01-10": {
+          "status": "bloqueado"
+        },
+        "2027-01-11": {
+          "status": "bloqueado"
+        },
+        "2027-01-12": {
+          "status": "bloqueado"
+        },
+        "2027-01-13": {
+          "status": "bloqueado"
+        },
+        "2027-01-14": {
           "status": "bloqueado"
         },
         "2027-06-01": {
